@@ -292,12 +292,12 @@
     <span style="font-weight:600; margin:0 8px;">Latest YouTube Videos</span>
   </summary>
 
-  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/leB_hCroEk8"><img width="140px" src="http://img.youtube.com/vi/leB_hCroEk8/maxresdefault.jpg"></a></td>
+  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/atKRqEasoZo"><img width="140px" src="http://img.youtube.com/vi/atKRqEasoZo/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/atKRqEasoZo">The Man Who Invented TV &lpar;And Lost It All&rpar;</a><br/>Nov 28, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/leB_hCroEk8"><img width="140px" src="http://img.youtube.com/vi/leB_hCroEk8/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/leB_hCroEk8">The war that started because of a pig 🐷 #History #Shorts</a><br/>Nov 28, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/ufCSd8HGARY"><img width="140px" src="http://img.youtube.com/vi/ufCSd8HGARY/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/ufCSd8HGARY">The Guy Who Napped During an Olympic Marathon 😴🏅 #History #Olympics #Shorts</a><br/>Nov 27, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/IJ9B8BtPNuw"><img width="140px" src="http://img.youtube.com/vi/IJ9B8BtPNuw/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/IJ9B8BtPNuw">How To Prove You&#39;re Alive When The Gov Says You&#39;re Dead #shorts #crazy #facts</a><br/>Nov 27, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
   
 </details>
