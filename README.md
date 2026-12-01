@@ -292,12 +292,12 @@
     <span style="font-weight:600; margin:0 8px;">Latest YouTube Videos</span>
   </summary>
 
-  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/atKRqEasoZo"><img width="140px" src="http://img.youtube.com/vi/atKRqEasoZo/maxresdefault.jpg"></a></td>
+  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/dVcTE2yfwDs"><img width="140px" src="http://img.youtube.com/vi/dVcTE2yfwDs/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/dVcTE2yfwDs">GTA 6 Was Leaked From a Hotel TV 😳</a><br/>Dec 1, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/c1ttwfK2kzk"><img width="140px" src="http://img.youtube.com/vi/c1ttwfK2kzk/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/c1ttwfK2kzk">Google’s first server case was made of LEGOS! Did you know this? 🤯 #Google #Shorts</a><br/>Dec 1, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/atKRqEasoZo"><img width="140px" src="http://img.youtube.com/vi/atKRqEasoZo/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/atKRqEasoZo">The Man Who Invented TV &lpar;And Lost It All&rpar;</a><br/>Nov 28, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/leB_hCroEk8"><img width="140px" src="http://img.youtube.com/vi/leB_hCroEk8/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/leB_hCroEk8">The war that started because of a pig 🐷 #History #Shorts</a><br/>Nov 28, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/ufCSd8HGARY"><img width="140px" src="http://img.youtube.com/vi/ufCSd8HGARY/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/ufCSd8HGARY">The Guy Who Napped During an Olympic Marathon 😴🏅 #History #Olympics #Shorts</a><br/>Nov 27, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
   
 </details>
