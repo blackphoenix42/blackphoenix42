@@ -293,7 +293,7 @@
   </summary>
 
   <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=Ih6AOzZr-XI"><img width="140px" src="http://img.youtube.com/vi/Ih6AOzZr-XI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Ih6AOzZr-XI">Your computer is a time machine &lpar;if it&#39;s old&rpar;</a><br/>Dec 6, 2026</td></tr></table>
+<td><a href="https://www.youtube.com/watch?v=Ih6AOzZr-XI">Your computer is a time machine &lpar;if it&#39;s old&rpar;</a><br/>Dec 7, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/dVcTE2yfwDs"><img width="140px" src="http://img.youtube.com/vi/dVcTE2yfwDs/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/dVcTE2yfwDs">GTA 6 Was Leaked From a Hotel TV 😳</a><br/>Dec 1, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/c1ttwfK2kzk"><img width="140px" src="http://img.youtube.com/vi/c1ttwfK2kzk/maxresdefault.jpg"></a></td>
