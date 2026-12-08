@@ -312,7 +312,7 @@
     "sha256": "02d9993bc342b19bea7aa639de66689725219f216351b16d2a3510a32e18ebfe",
     "bytes": 1476,
     "last_status": "ok",
-    "last_checked": "2026-12-07T13:06:53.087806+00:00Z"
+    "last_checked": "2026-12-08T08:23:05.017716+00:00Z"
   },
   "https://skillicons.dev/icons?i=nodejs": {
     "type": "image",
@@ -465,7 +465,7 @@
     "sha256": "584216033e56a03496fb8e4cc4d58ae47b76b1b580c5655f4701980dbafd3e29",
     "bytes": 1870,
     "last_status": "ok",
-    "last_checked": "2026-12-07T13:06:52.538928+00:00Z"
+    "last_checked": "2026-12-08T08:23:05.477030+00:00Z"
   },
   "https://skillicons.dev/icons?i=githubactions": {
     "type": "image",
