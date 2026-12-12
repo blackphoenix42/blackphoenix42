@@ -61,6 +61,9 @@ www-youtube-com-1e2e199b:
 www-youtube-com-21e1c9ce:
   backup: assets/backups/www-youtube-com-21e1c9ce.md
   primary: https://www.youtube.com/shorts/1LwuUrD1Sxw
+www-youtube-com-6c0d9ec7:
+  backup: assets/backups/www-youtube-com-6c0d9ec7.md
+  primary: https://www.youtube.com/shorts/SUjjstMO5Po
 www-youtube-com-6ea4f73c:
   backup: assets/backups/www-youtube-com-6ea4f73c.md
   primary: https://www.youtube.com/watch?v=DK2Gi0KlwgU
@@ -85,12 +88,18 @@ www-youtube-com-df2903f7:
 www-youtube-com-e13eaac7:
   backup: assets/backups/www-youtube-com-e13eaac7.md
   primary: https://www.youtube.com/watch?v=Ih6AOzZr-XI
+www-youtube-com-e26d38ce:
+  backup: assets/backups/www-youtube-com-e26d38ce.md
+  primary: https://www.youtube.com/shorts/dJuw31NBL2A
 www-youtube-com-e30a23b0:
   backup: assets/backups/www-youtube-com-e30a23b0.md
   primary: https://www.youtube.com/shorts/pjnjEESRQ1o
 www-youtube-com-e984f17f:
   backup: assets/backups/www-youtube-com-e984f17f.md
   primary: https://www.youtube.com/shorts/atKRqEasoZo
+www-youtube-com-e9f52411:
+  backup: assets/backups/www-youtube-com-e9f52411.md
+  primary: https://www.youtube.com/shorts/MrYfxuiHsTg
 www-youtube-com-f2cbdb64:
   backup: assets/backups/www-youtube-com-f2cbdb64.md
   primary: https://www.youtube.com/shorts/dVcTE2yfwDs
