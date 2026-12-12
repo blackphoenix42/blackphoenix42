@@ -292,12 +292,12 @@
     <span style="font-weight:600; margin:0 8px;">Latest YouTube Videos</span>
   </summary>
 
-  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/watch?v=Ih6AOzZr-XI"><img width="140px" src="http://img.youtube.com/vi/Ih6AOzZr-XI/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/watch?v=Ih6AOzZr-XI">Your computer is a time machine &lpar;if it&#39;s old&rpar;</a><br/>Dec 7, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/dVcTE2yfwDs"><img width="140px" src="http://img.youtube.com/vi/dVcTE2yfwDs/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/dVcTE2yfwDs">GTA 6 Was Leaked From a Hotel TV 😳</a><br/>Dec 1, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/c1ttwfK2kzk"><img width="140px" src="http://img.youtube.com/vi/c1ttwfK2kzk/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/c1ttwfK2kzk">Google’s first server case was made of LEGOS! Did you know this? 🤯 #Google #Shorts</a><br/>Dec 1, 2026</td></tr></table>
+  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/dJuw31NBL2A"><img width="140px" src="http://img.youtube.com/vi/dJuw31NBL2A/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/dJuw31NBL2A">Can You Beat This 1837-Rated Puzzle? #shorts #chess</a><br/>Dec 12, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/SUjjstMO5Po"><img width="140px" src="http://img.youtube.com/vi/SUjjstMO5Po/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/SUjjstMO5Po">Can You Solve this puzzle? #chess #shorts</a><br/>Dec 12, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/MrYfxuiHsTg"><img width="140px" src="http://img.youtube.com/vi/MrYfxuiHsTg/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/MrYfxuiHsTg">Can You Win This Pawn Race? #chess #puzzle</a><br/>Dec 12, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
   
 </details>
