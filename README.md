@@ -292,12 +292,12 @@
     <span style="font-weight:600; margin:0 8px;">Latest YouTube Videos</span>
   </summary>
 
-  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/dJuw31NBL2A"><img width="140px" src="http://img.youtube.com/vi/dJuw31NBL2A/maxresdefault.jpg"></a></td>
+  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/nMCxlonx0dA"><img width="140px" src="http://img.youtube.com/vi/nMCxlonx0dA/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/nMCxlonx0dA">Is this the fastest checkmate? #chess #shorts</a><br/>Dec 13, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/dJuw31NBL2A"><img width="140px" src="http://img.youtube.com/vi/dJuw31NBL2A/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/dJuw31NBL2A">Can You Beat This 1837-Rated Puzzle? #shorts #chess</a><br/>Dec 12, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/SUjjstMO5Po"><img width="140px" src="http://img.youtube.com/vi/SUjjstMO5Po/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/SUjjstMO5Po">Can You Solve this puzzle? #chess #shorts</a><br/>Dec 12, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/MrYfxuiHsTg"><img width="140px" src="http://img.youtube.com/vi/MrYfxuiHsTg/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/MrYfxuiHsTg">Can You Win This Pawn Race? #chess #puzzle</a><br/>Dec 12, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
   
 </details>
