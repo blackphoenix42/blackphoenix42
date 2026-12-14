@@ -61,6 +61,9 @@ www-youtube-com-1e2e199b:
 www-youtube-com-21e1c9ce:
   backup: assets/backups/www-youtube-com-21e1c9ce.md
   primary: https://www.youtube.com/shorts/1LwuUrD1Sxw
+www-youtube-com-29b3cff2:
+  backup: assets/backups/www-youtube-com-29b3cff2.md
+  primary: https://www.youtube.com/shorts/nMCxlonx0dA
 www-youtube-com-6c0d9ec7:
   backup: assets/backups/www-youtube-com-6c0d9ec7.md
   primary: https://www.youtube.com/shorts/SUjjstMO5Po
