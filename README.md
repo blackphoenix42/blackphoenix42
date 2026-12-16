@@ -292,12 +292,12 @@
     <span style="font-weight:600; margin:0 8px;">Latest YouTube Videos</span>
   </summary>
 
-  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/gAefgK5IvTM"><img width="140px" src="http://img.youtube.com/vi/gAefgK5IvTM/maxresdefault.jpg"></a></td>
+  <!-- YOUTUBE:START --><table><tr><td><a href="https://www.youtube.com/shorts/i8suwgZpffc"><img width="140px" src="http://img.youtube.com/vi/i8suwgZpffc/maxresdefault.jpg"></a></td>
+<td><a href="https://www.youtube.com/shorts/i8suwgZpffc">Find the Winning Move Before Time Runs Out! ⏳ #Chess #ChessPuzzle #Challenge</a><br/>Dec 16, 2026</td></tr></table>
+<table><tr><td><a href="https://www.youtube.com/shorts/gAefgK5IvTM"><img width="140px" src="http://img.youtube.com/vi/gAefgK5IvTM/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/gAefgK5IvTM">Find the Hidden Winning Move #shorts #chess</a><br/>Dec 15, 2026</td></tr></table>
 <table><tr><td><a href="https://www.youtube.com/shorts/zvVSN2EbUOk"><img width="140px" src="http://img.youtube.com/vi/zvVSN2EbUOk/maxresdefault.jpg"></a></td>
 <td><a href="https://www.youtube.com/shorts/zvVSN2EbUOk">Can You Find This Winning Combo? #chess #checkmate #shorts</a><br/>Dec 15, 2026</td></tr></table>
-<table><tr><td><a href="https://www.youtube.com/shorts/m2RC75RkpQ4"><img width="140px" src="http://img.youtube.com/vi/m2RC75RkpQ4/maxresdefault.jpg"></a></td>
-<td><a href="https://www.youtube.com/shorts/m2RC75RkpQ4">I Needed a Hint for This Chess Puzzle 💀 #chess #shorts</a><br/>Dec 15, 2026</td></tr></table>
 <!-- YOUTUBE:END -->
   
 </details>
