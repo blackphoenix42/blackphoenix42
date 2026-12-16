@@ -64,18 +64,27 @@ www-youtube-com-21e1c9ce:
 www-youtube-com-29b3cff2:
   backup: assets/backups/www-youtube-com-29b3cff2.md
   primary: https://www.youtube.com/shorts/nMCxlonx0dA
+www-youtube-com-4e1de1c6:
+  backup: assets/backups/www-youtube-com-4e1de1c6.md
+  primary: https://www.youtube.com/shorts/zvVSN2EbUOk
 www-youtube-com-6c0d9ec7:
   backup: assets/backups/www-youtube-com-6c0d9ec7.md
   primary: https://www.youtube.com/shorts/SUjjstMO5Po
 www-youtube-com-6ea4f73c:
   backup: assets/backups/www-youtube-com-6ea4f73c.md
   primary: https://www.youtube.com/watch?v=DK2Gi0KlwgU
+www-youtube-com-7b326b18:
+  backup: assets/backups/www-youtube-com-7b326b18.md
+  primary: https://www.youtube.com/shorts/gAefgK5IvTM
 www-youtube-com-8cfff515:
   backup: assets/backups/www-youtube-com-8cfff515.md
   primary: https://www.youtube.com/watch?v=2DidcRgfmg8
 www-youtube-com-a02c5da4:
   backup: assets/backups/www-youtube-com-a02c5da4.md
   primary: https://www.youtube.com/shorts/xvP_k55ZQhM
+www-youtube-com-b4d968d6:
+  backup: assets/backups/www-youtube-com-b4d968d6.md
+  primary: https://www.youtube.com/shorts/m2RC75RkpQ4
 www-youtube-com-b82b3eb6:
   backup: assets/backups/www-youtube-com-b82b3eb6.md
   primary: https://www.youtube.com/channel/UCcINlOM-rC1_8yiRGH_iFBg?sub_confirmation=1
