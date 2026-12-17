@@ -88,6 +88,9 @@ www-youtube-com-b4d968d6:
 www-youtube-com-b82b3eb6:
   backup: assets/backups/www-youtube-com-b82b3eb6.md
   primary: https://www.youtube.com/channel/UCcINlOM-rC1_8yiRGH_iFBg?sub_confirmation=1
+www-youtube-com-bfb19432:
+  backup: assets/backups/www-youtube-com-bfb19432.md
+  primary: https://www.youtube.com/shorts/i8suwgZpffc
 www-youtube-com-c95f1016:
   backup: assets/backups/www-youtube-com-c95f1016.md
   primary: https://www.youtube.com/shorts/leB_hCroEk8
