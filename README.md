@@ -419,7 +419,7 @@ Text               39 mins         ⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 
 <!-- QUOTE:START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Learning%20to%20write%20programs%20stretches%20your%20mind%2C%20and%20helps%20you%20think%20better%2C%20creates%20a%20way%20of%20thinking%20about%20things%20that%20I%20think%20is%20helpful%20in%20all%20domains.&author=Bill%20Gates&t=1797710893" alt="Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=If%20you%20hang%20out%20with%20chickens%2C%20you%27re%20going%20to%20cluck%20and%20if%20you%20hang%20out%20with%20eagles%2C%20you%27re%20going%20to%20fly.&author=Steve%20Maraboli&t=1797722430" alt="Quote"/>
 </div>
 <!-- QUOTE:END -->
 
