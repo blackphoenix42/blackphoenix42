@@ -419,7 +419,7 @@ Text               39 mins         ⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 
 <!-- QUOTE:START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=If%20you%20hang%20out%20with%20chickens%2C%20you%27re%20going%20to%20cluck%20and%20if%20you%20hang%20out%20with%20eagles%2C%20you%27re%20going%20to%20fly.&author=Steve%20Maraboli&t=1797722430" alt="Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Programming%20isn%27t%20about%20what%20you%20know%3B%20it%27s%20about%20what%20you%20can%20figure%20out.&author=Chris%20Pine&t=1797732756" alt="Quote"/>
 </div>
 <!-- QUOTE:END -->
 
