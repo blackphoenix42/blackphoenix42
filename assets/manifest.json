@@ -15,7 +15,7 @@
     "sha256": "fd90575ee7a64ea265a3a98645ef2f2c70dd298e960f50663289fefa08a39746",
     "bytes": 2023,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:57.558339+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.589701+00:00Z"
   },
   "https://skillicons.dev/icons?i=grafana": {
     "type": "image",
@@ -24,7 +24,7 @@
     "sha256": "5a23a7df708b44662330c5ee5697fafd1d2a2135553daf85d9aeeb2d3c6ba9cc",
     "bytes": 9248,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.538240+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.577890+00:00Z"
   },
   "https://cdn.simpleicons.org/github/ffffff": {
     "type": "image",
@@ -42,7 +42,7 @@
     "sha256": "5e9f635cf37b1e3065d6d38a4e31a0e72eee39aba4d0b6e1288afc005172bf1a",
     "bytes": 2844,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.767636+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.352275+00:00Z"
   },
   "https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Where%20do%20developers%20drink%3F%20%E2%80%94%20The%20Foo%20bar&fontSize=16&fontColor=ffffff&animation=twinkling": {
     "type": "image",
@@ -60,7 +60,7 @@
     "sha256": "39041a3f81aefdc6b019453d1bcb2dde7f5a7618c26d13bd24d1d42375a47150",
     "bytes": 1876,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:53.593248+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.839713+00:00Z"
   },
   "https://cdn.simpleicons.org/medium/ffffff": {
     "type": "image",
@@ -78,7 +78,7 @@
     "sha256": "97749410baf73e1b0a30cdcaae57df44658d31def772fdd55067dad3156106d6",
     "bytes": 3648,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.324358+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.053037+00:00Z"
   },
   "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=If%20you%20are%20not%20embarrassed%20by%20the%20first%20version%20of%20your%20product%2C%20you%27ve%20launched%20too%20late.&author=Reid%20Hoffman&t=1761385128": {
     "type": "image",
@@ -93,10 +93,10 @@
     "type": "image",
     "slug": "github-com-b728b1e4",
     "path": "assets/auto/github-com-b728b1e4.svg",
-    "sha256": "81674d4e2800907b9d8fb51c7a8f324e6942a19972e466e0793c1cf11d898233",
-    "bytes": 212750,
+    "sha256": "88f75b3a52512cea32d4ae3f9b780223f76359b18dd39ceb102b326deedb0f20",
+    "bytes": 212804,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.045139+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.962231+00:00Z"
   },
   "https://skillicons.dev/icons?i=jest": {
     "type": "image",
@@ -105,7 +105,7 @@
     "sha256": "a61096cc98d9a81e8eff6c9842076f649da37f02aa3db6f9b974edf2cfba2e3c",
     "bytes": 5210,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.636945+00:00Z"
+    "last_checked": "2026-12-21T10:24:26.417086+00:00Z"
   },
   "https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white": {
     "type": "image",
@@ -114,7 +114,7 @@
     "sha256": "7caccbb6d3cffaae4c2397928d84dab0ff2d73f12cc75e2fb61f1732c31cc17f",
     "bytes": 445,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.146328+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.318245+00:00Z"
   },
   "https://skillicons.dev/icons?i=docker": {
     "type": "image",
@@ -123,7 +123,7 @@
     "sha256": "c6463a692c02e7c494dbfbf9635202d597503bf749e87b1605b220ff1d34a53e",
     "bytes": 1210,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.446132+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.552227+00:00Z"
   },
   "https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white": {
     "type": "image",
@@ -132,7 +132,7 @@
     "sha256": "b537cee23a52c89eb811ce94cae3dd2d78b58649c328a3045843d75205a51acc",
     "bytes": 1027,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.869682+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.395534+00:00Z"
   },
   "https://skillicons.dev/icons?i=express": {
     "type": "image",
@@ -141,7 +141,7 @@
     "sha256": "779813116788df0d8348ef55f0dc6e728e480db2ab54bf4a1726df9382189206",
     "bytes": 2191,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.648983+00:00Z"
+    "last_checked": "2026-12-21T10:24:26.374200+00:00Z"
   },
   "https://skillicons.dev/icons?i=jenkins": {
     "type": "image",
@@ -150,7 +150,7 @@
     "sha256": "fb34361a3c9b3ead9cd97a44d5fc495159d0477a8df4949a5d81f516e20595c1",
     "bytes": 25610,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.524649+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.972970+00:00Z"
   },
   "https://img.shields.io/badge/𝕏%20(Twitter)-1DA1F2?style=for-the-badge&logo=x&logoColor=white": {
     "type": "image",
@@ -159,7 +159,7 @@
     "sha256": "7004ee18d7345ffd7029aec4f03063ce3e2901a133d4c3ead5e2b3638cbf8cb8",
     "bytes": 958,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.920468+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.288840+00:00Z"
   },
   "http://img.youtube.com/vi/P9Q8uiX5I7E/maxresdefault.jpg": {
     "type": "image",
@@ -177,7 +177,7 @@
     "sha256": "f3f20b606bd382dda978157f04c55107be0030419df6520e01706b8db7590ac8",
     "bytes": 880,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.442530+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.407417+00:00Z"
   },
   "https://skillicons.dev/icons?i=cpp": {
     "type": "image",
@@ -186,7 +186,7 @@
     "sha256": "835dd2800e9d8c41fd353e3f513cdc16d99ee106d8b7fe101d8ed440deb805e3",
     "bytes": 1098,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.913013+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.475326+00:00Z"
   },
   "https://img.shields.io/badge/-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white": {
     "type": "image",
@@ -195,7 +195,7 @@
     "sha256": "47c5e35185b03756aa1e7b0e7cb15e3ea4cec53c6dd6e71c8f9903bd4d2e496e",
     "bytes": 1164,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.159655+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.036243+00:00Z"
   },
   "https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=1000&height=60&lines=SDE%E2%80%912+%E2%80%A2+Systems+%26+Performance+%E2%80%94+design+%E2%86%92+build+%E2%86%92+scale;Scalable+services%2C+clean+APIs+%E2%80%A2+low+latency%2C+high+throughput;Codeforces+Master+%E2%80%A2+CodeChef+6%E2%AD%90+%E2%80%A2+LeetCode+Knight+%E2%80%A2+HackerRank+6%E2%AD%90": {
     "type": "image",
@@ -204,16 +204,16 @@
     "sha256": "1a026b2b19243dbe829602c4fefb5862d35488a87a654d97937723f89789b1ff",
     "bytes": 11058,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:57.546159+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.929010+00:00Z"
   },
   "https://github-readme-streak-stats.herokuapp.com/?user=blackphoenix42&theme=github-dark-blue&hide_border=true&background=0d1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF": {
     "type": "image",
     "slug": "github-readme-streak-stats-herokuapp-com-bab970c5",
     "path": "assets/auto/github-readme-streak-stats-herokuapp-com-bab970c5.svg",
-    "sha256": "464ed9efa73d5ba740a619c27f42a68cef60b61109e80bbb3e6daeca35400aaa",
+    "sha256": "38fc053c52189d165566a6b15d5a689068b793281f97fe3b17113bb706b128f8",
     "bytes": 7054,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:53.549164+00:00Z"
+    "last_checked": "2026-12-21T10:24:26.362059+00:00Z"
   },
   "https://skillicons.dev/icons?i=kubernetes": {
     "type": "image",
@@ -222,7 +222,7 @@
     "sha256": "f328f81c8b565d07b11aae44d8448499a63c3229b4c2629553bbafd069a6b322",
     "bytes": 7046,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.702348+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.294836+00:00Z"
   },
   "https://img.shields.io/badge/🔎-AlgoLens-58A6FF?style=for-the-badge&logo=react&logoColor=white": {
     "type": "image",
@@ -231,7 +231,7 @@
     "sha256": "2b56b378b5bb088b2d5c3b2cb024a2ac0169e649ace2416ef88c76e5ecac93f9",
     "bytes": 4584,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.367831+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.920324+00:00Z"
   },
   "https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white": {
     "type": "image",
@@ -240,16 +240,16 @@
     "sha256": "823da9cfa02d315dc7e7959e70b0c6d87164de5d0c4fa2d30a5cbbdec1f7f17a",
     "bytes": 1571,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.651200+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.022740+00:00Z"
   },
   "https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Ayush%20Yadav&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Software%20Engineer%20|%20Competitive%20Programmer%20|%20Systems%20Designer&descAlignY=55&descAlign=50": {
     "type": "image",
     "slug": "capsule-render-vercel-app-56ab8237",
     "path": "assets/auto/capsule-render-vercel-app-56ab8237.svg",
-    "sha256": "21a2b8013c56a53176675f80ef468b04996c2d78c24db14ba60308728e20c167",
+    "sha256": "65dc0c86a3b4fce2e69cebe9581be044c2bfb7833231197742bddcdd5eaad04f",
     "bytes": 2612,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:52.073752+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.527915+00:00Z"
   },
   "https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white": {
     "type": "image",
@@ -258,7 +258,7 @@
     "sha256": "a650a246553016689aef675883421bbf56da9acfddb5fb6b3b5169e78b6064be",
     "bytes": 1154,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.830554+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.708785+00:00Z"
   },
   "https://skillicons.dev/icons?i=aws": {
     "type": "image",
@@ -267,7 +267,7 @@
     "sha256": "efc79aeb95bbffa7db3593d295875fc1c2900fced9d39bc91239bbb5ecdd2047",
     "bytes": 6072,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.929956+00:00Z"
+    "last_checked": "2026-12-21T10:24:26.404844+00:00Z"
   },
   "https://skillicons.dev/icons?i=graphql": {
     "type": "image",
@@ -276,7 +276,7 @@
     "sha256": "2d20fd3fc814ce5c373b5ea3d6690cba89b94f91f1f8f4af0b3030bcf3a43fe9",
     "bytes": 2633,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.924086+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.903944+00:00Z"
   },
   "https://img.shields.io/badge/🏋️-PostureIQ%20%28AI%2FML%29-58A6FF?style=for-the-badge&logo=opencv&logoColor=white": {
     "type": "image",
@@ -285,7 +285,7 @@
     "sha256": "a19e661cc0fd840c3a6a7c69372b304e4b490127d73b61fb08f83d61bde50eea",
     "bytes": 2478,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.853909+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.671828+00:00Z"
   },
   "https://img.shields.io/badge/MPipe-00A6FF?style=flat-square": {
     "type": "image",
@@ -294,7 +294,7 @@
     "sha256": "0f9f98cdd64d501464cc4603ccc64eea87966c326c49e07eb936bf93899d70d2",
     "bytes": 467,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:57.243953+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.855146+00:00Z"
   },
   "https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB": {
     "type": "image",
@@ -303,7 +303,7 @@
     "sha256": "467604ec4b9a678f113a1e31df3f58087b660661697045323466866fa30f2e9a",
     "bytes": 4465,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.934140+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.891930+00:00Z"
   },
   "https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white": {
     "type": "image",
@@ -312,7 +312,7 @@
     "sha256": "02d9993bc342b19bea7aa639de66689725219f216351b16d2a3510a32e18ebfe",
     "bytes": 1476,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:52.300691+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.610773+00:00Z"
   },
   "https://skillicons.dev/icons?i=nodejs": {
     "type": "image",
@@ -321,7 +321,7 @@
     "sha256": "eacf89e6cb29ba4cc5f5cbaeb14824a658878825828c04efa69273c38e468fa2",
     "bytes": 3636,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.676560+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.364459+00:00Z"
   },
   "https://skillicons.dev/icons?i=gcp": {
     "type": "image",
@@ -330,7 +330,7 @@
     "sha256": "869c96ed5fff369e49ae7856254d1239fabe77803c2c5843740ba165a1a52b51",
     "bytes": 1663,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.778369+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.514543+00:00Z"
   },
   "https://skillicons.dev/icons?i=git": {
     "type": "image",
@@ -339,7 +339,7 @@
     "sha256": "6b5807a6b5ebfb262f72a2464ee039c1112006931a5bdffee9e7a7f84b407abe",
     "bytes": 2947,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:52.567150+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.105937+00:00Z"
   },
   "https://img.shields.io/github/followers/blackphoenix42?label=Followers&style=flat-square&color=58A6FF&logo=github": {
     "type": "image",
@@ -348,7 +348,7 @@
     "sha256": "5b7036dd8292738e9c2e9931413a08e2ad4c17795110ed5b55ded0ea0d10e910",
     "bytes": 1832,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.815220+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.271042+00:00Z"
   },
   "https://github-profile-trophy.vercel.app/?username=blackphoenix42&row=1&theme=discord": {
     "type": "image",
@@ -375,7 +375,7 @@
     "sha256": "c41cb1c3c7d9c90f562309e7d7463d39888773680ac89caa303d95745bf37f4a",
     "bytes": 916,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:03.920983+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.814389+00:00Z"
   },
   "https://img.shields.io/badge/Torch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white": {
     "type": "image",
@@ -384,7 +384,7 @@
     "sha256": "2613e1093903f94618c0a503300d79b0c822fe075f6be50bf77262604dc4a7c3",
     "bytes": 1161,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:53.705360+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.030439+00:00Z"
   },
   "https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white": {
     "type": "image",
@@ -393,7 +393,7 @@
     "sha256": "10162c5f4a5db2c864ed82b3a2bc3fa5e1720e4fe28c5f38d9ac5f8b924b0db2",
     "bytes": 2300,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.690062+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.751440+00:00Z"
   },
   "https://skillicons.dev/icons?i=java": {
     "type": "image",
@@ -402,7 +402,7 @@
     "sha256": "3626c55bcc164f875cf500df6b899a1478106f691f847a6657c3de6e22d26ebb",
     "bytes": 2399,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.753569+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.341445+00:00Z"
   },
   "https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white": {
     "type": "image",
@@ -411,7 +411,7 @@
     "sha256": "d9d982abe3bf91f586d1c3a734751ef2f5f5b46dcf07b9620b56b59c9b9550d9",
     "bytes": 980,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:03.935978+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.629354+00:00Z"
   },
   "https://img.shields.io/badge/-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white": {
     "type": "image",
@@ -420,7 +420,7 @@
     "sha256": "7387d211e40dc8362dc5386f9cd7fa1a9c5ed7c3d7033e8ba3c5649dd24543c3",
     "bytes": 2384,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.663850+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.254291+00:00Z"
   },
   "https://skillicons.dev/icons?i=cmake": {
     "type": "image",
@@ -429,7 +429,7 @@
     "sha256": "be8b93aa3ef007c65db6f2038f8e3a0c88bf6db3083d8719daf50293dd14541d",
     "bytes": 1783,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:53.576694+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.000704+00:00Z"
   },
   "https://skillicons.dev/icons?i=go": {
     "type": "image",
@@ -438,7 +438,7 @@
     "sha256": "525c35f4d7d9cd2f31355627ca386d5f57d92534c667bf8921be76aefa50ed43",
     "bytes": 2776,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.740641+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.975918+00:00Z"
   },
   "https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white": {
     "type": "image",
@@ -447,7 +447,7 @@
     "sha256": "23b173c78b023273688db046f4edad44f4bc0fb8a5ed923ab80ae28fa0e390bb",
     "bytes": 996,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.500508+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.325673+00:00Z"
   },
   "https://img.shields.io/badge/🔥-Perf%20Toolkit-58A6FF?style=for-the-badge&logo=c%2B%2B&logoColor=white": {
     "type": "image",
@@ -456,7 +456,7 @@
     "sha256": "137ef6a2d714645505bb92f5b749294ec99e0d2b2db036423beb22fb7a8ed9af",
     "bytes": 1714,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:52.409414+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.539347+00:00Z"
   },
   "https://img.shields.io/badge/Perforce-404040?style=flat-square&logo=perforce&logoColor=white": {
     "type": "image",
@@ -465,7 +465,7 @@
     "sha256": "584216033e56a03496fb8e4cc4d58ae47b76b1b580c5655f4701980dbafd3e29",
     "bytes": 1870,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.434537+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.241141+00:00Z"
   },
   "https://skillicons.dev/icons?i=githubactions": {
     "type": "image",
@@ -474,7 +474,7 @@
     "sha256": "fc56c02bdeb8d3e019c2c96121e7f41a2b3f1b3847db7b1d99062627151e3658",
     "bytes": 3890,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.935190+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.016803+00:00Z"
   },
   "https://github-readme-stats.vercel.app/api/top-langs/?username=blackphoenix42&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact&title_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&cache_seconds=1&v=2": {
     "type": "image",
@@ -483,7 +483,7 @@
     "sha256": "f72b3c5e1ce192172a8d65879fc1933ca67461421543b5d38388a9ff777374e4",
     "bytes": 5734,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.287998+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.265058+00:00Z"
   },
   "https://img.shields.io/badge/Status-Active-FF6B35?style=flat-square": {
     "type": "image",
@@ -492,7 +492,7 @@
     "sha256": "8d87025f96d5285746107e6a6d8ee370870f8d816ee1e897cccf5c5b9441ac22",
     "bytes": 559,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:04.185198+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.005271+00:00Z"
   },
   "https://readmemd-stats-blackphoenix42.vercel.app/api?username=blackphoenix42&show_icons=true&theme=dracula&count_private=true&hide_border=true&include_all_commits=true&show_icons=true&icon_color=58A6FF&title_color=58A6FF&text_color=c9d1d9&bg_color=0d1117&cache_seconds=300": {
     "type": "image",
@@ -501,7 +501,7 @@
     "sha256": "4ade97b40ea2bbedea8972abc5ac3c292f17c320750ed5f65c788dfaa89ef62e",
     "bytes": 7006,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:02.899765+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.239711+00:00Z"
   },
   "https://img.shields.io/badge/Focus-Software%20Engineer-58A6FF?style=flat-square": {
     "type": "image",
@@ -510,7 +510,7 @@
     "sha256": "15e73e0034a654ebdf9c5d3710ae00cd39722bcab69ce24d5ddc9a8aed45d309",
     "bytes": 592,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:57.119838+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.578138+00:00Z"
   },
   "https://skillicons.dev/icons?i=typescript": {
     "type": "image",
@@ -519,7 +519,7 @@
     "sha256": "2e3883815e20a555ce17e917cb922002f5c4435fa1963fadb92ac2e0484e79fa",
     "bytes": 1998,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:04.197619+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.093244+00:00Z"
   },
   "https://skillicons.dev/icons?i=prometheus": {
     "type": "image",
@@ -528,7 +528,7 @@
     "sha256": "9aae163c9b51596f54e0187a2ab70ab8b72660b252c45c34b2059c1f96a97fea",
     "bytes": 1428,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.377413+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.564377+00:00Z"
   },
   "http://img.youtube.com/vi/DK2Gi0KlwgU/maxresdefault.jpg": {
     "type": "image",
@@ -546,7 +546,7 @@
     "sha256": "5ba6ca5bc1cfbf10e4dac301c5795dcd4cae09aae88c929066559f3bed525153",
     "bytes": 2308,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.795939+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.513903+00:00Z"
   },
   "https://skillicons.dev/icons?i=mongodb": {
     "type": "image",
@@ -555,7 +555,7 @@
     "sha256": "66df37c9cbc95b9acd0b0c9c0fcb27f3ab6e1664ca94c77d52a722bb5b24a74a",
     "bytes": 1346,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:03.947490+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.940516+00:00Z"
   },
   "https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white": {
     "type": "image",
@@ -564,7 +564,7 @@
     "sha256": "26de6aefccdb67f5ccf7c713bad71be8e92f8dc65dfeddbffa5ef77038f5bb95",
     "bytes": 7845,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.975466+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.644173+00:00Z"
   },
   "https://skillicons.dev/icons?i=terraform": {
     "type": "image",
@@ -573,7 +573,7 @@
     "sha256": "6865e5e6ab6874f9579f40b8d93c0ef141c99603b402f616b0424a7c7ce7a99e",
     "bytes": 855,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:57.570169+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.448198+00:00Z"
   },
   "https://img.shields.io/badge/Location-Delhi%2C%20India-58A6FF?style=flat-square&logo=googlemaps": {
     "type": "image",
@@ -582,7 +582,7 @@
     "sha256": "0220e6a9af23d46fc606f960fe77f66e854433aa9b496407f30838cdc0dc94ff",
     "bytes": 2050,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.901738+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.723793+00:00Z"
   },
   "https://cdn.simpleicons.org/stackoverflow/F48024": {
     "type": "image",
@@ -600,7 +600,7 @@
     "sha256": "5a1ce5a92a4b3a4a296e34a151b7f7cf186647a46913222ce4ab4b2473416249",
     "bytes": 1157,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.476554+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.315268+00:00Z"
   },
   "https://img.shields.io/badge/-Medium-000000?style=for-the-badge&logo=medium&logoColor=white": {
     "type": "image",
@@ -609,7 +609,7 @@
     "sha256": "719250e814128dd8ace63797a2709133d9b39b4f7d65d3e5280e1eb6a03dd235",
     "bytes": 1846,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.133667+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.404799+00:00Z"
   },
   "https://skillicons.dev/icons?i=postman": {
     "type": "image",
@@ -618,7 +618,7 @@
     "sha256": "90dec270f55aeab6d9104b89c64b8a6b1aeedbb60e6486e349f845cac508ac8a",
     "bytes": 8537,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.501731+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.525184+00:00Z"
   },
   "https://skillicons.dev/icons?i=postgres": {
     "type": "image",
@@ -627,7 +627,7 @@
     "sha256": "c93c447bc03f078ba628f12a5bb87f7adf4b754a3276fa78303be52716c3611d",
     "bytes": 4016,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.807165+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.312405+00:00Z"
   },
   "https://img.shields.io/badge/Dckr-2496ED?style=flat-square&logo=docker&logoColor=white": {
     "type": "image",
@@ -636,7 +636,7 @@
     "sha256": "656e87fd0438bcfcf4c2a5f87e357a30f9eaebf57068b3b8a849db0ae8b4925e",
     "bytes": 934,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.625077+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.957940+00:00Z"
   },
   "https://skillicons.dev/icons?i=linux": {
     "type": "image",
@@ -645,7 +645,7 @@
     "sha256": "f13bcb45e1a85fc26bea87de0b483d70361c99c447092dd1a5bec65d8e50dfa8",
     "bytes": 7513,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.945636+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.736364+00:00Z"
   },
   "https://skillicons.dev/icons?i=redis": {
     "type": "image",
@@ -654,7 +654,7 @@
     "sha256": "aed2bc135fa4878ce6e83fcfba66dcb0360223c00c8a9cd057b411a76daed5e4",
     "bytes": 3842,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:03.981219+00:00Z"
+    "last_checked": "2026-12-21T10:24:25.363211+00:00Z"
   },
   "https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white": {
     "type": "image",
@@ -663,7 +663,7 @@
     "sha256": "03cfbd68393ace71af0830497959c6141ac85229293b79d9d5d5151ab5aa5b8e",
     "bytes": 3266,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:54.843406+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.270710+00:00Z"
   },
   "https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white": {
     "type": "image",
@@ -672,7 +672,7 @@
     "sha256": "34b1addee6a86f094da5ed8dd42c28b6f78e7dbab8e79f16787881232247ce48",
     "bytes": 3358,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.713048+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.992160+00:00Z"
   },
   "https://skillicons.dev/icons?i=rabbitmq": {
     "type": "image",
@@ -681,7 +681,7 @@
     "sha256": "1b237ddca76104b68726cd7fd044e12a1312205e6014d33e35226e46e08039bb",
     "bytes": 1252,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:57.271530+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.538710+00:00Z"
   },
   "https://skillicons.dev/icons?i=vscode": {
     "type": "image",
@@ -690,7 +690,7 @@
     "sha256": "7e1470e1fed588e273719b394b1e182a8f20502ce64a320e6ef835355c26241c",
     "bytes": 1427,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:56.883696+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.041848+00:00Z"
   },
   "https://github-readme-activity-graph.vercel.app/graph?username=blackphoenix42&theme=github-compact&hide_border=true&bg_color=0d1117&color=58A6FF&line=58A6FF&point=ffffff": {
     "type": "image",
@@ -708,7 +708,7 @@
     "sha256": "76c6616fcf82572318adf0fdeff723502971827a6bf0897799464c614bf6059e",
     "bytes": 566,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:55.264544+00:00Z"
+    "last_checked": "2026-12-21T10:24:29.068188+00:00Z"
   },
   "https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white": {
     "type": "image",
@@ -717,7 +717,7 @@
     "sha256": "efc94f4f58ebf07025020631bf991cead52cfd64e1356b0f2776ec1031e64258",
     "bytes": 1593,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.788775+00:00Z"
+    "last_checked": "2026-12-21T10:24:28.282222+00:00Z"
   },
   "https://stackoverflow.com/questions/67640916/list-index-out-of-range-with-a-loop/67641111#67641111": {
     "type": "link",
@@ -738,7 +738,7 @@
     "slug": "discord-gg-78298979",
     "backup_path": "assets/backups/discord-gg-78298979.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:07.565537+00:00Z"
+    "last_checked": "2026-12-21T10:24:32.937736+00:00Z"
   },
   "https://stackoverflow.com/questions/67886495/how-can-i-add-icon-to-react-link/67887089#67887089": {
     "type": "link",
@@ -773,7 +773,7 @@
     "slug": "stackoverflow-com-2729a72a",
     "backup_path": "assets/backups/stackoverflow-com-2729a72a.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:07.258340+00:00Z"
+    "last_checked": "2026-12-21T10:24:31.951787+00:00Z"
   },
   "https://www.youtube.com/watch?v=P9Q8uiX5I7E": {
     "type": "link",
@@ -801,14 +801,14 @@
     "slug": "www-twitter-com-b29db3b6",
     "backup_path": "assets/backups/www-twitter-com-b29db3b6.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:05.923701+00:00Z"
+    "last_checked": "2026-12-21T10:24:34.068297+00:00Z"
   },
   "https://www.youtube.com/channel/UCcINlOM-rC1_8yiRGH_iFBg?sub_confirmation=1": {
     "type": "link",
     "slug": "www-youtube-com-b82b3eb6",
     "backup_path": "assets/backups/www-youtube-com-b82b3eb6.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:09.752347+00:00Z"
+    "last_checked": "2026-12-21T10:24:30.142076+00:00Z"
   },
   "https://www.youtube.com/watch?v=2DidcRgfmg8": {
     "type": "link",
@@ -1003,7 +1003,7 @@
     "slug": "github-com-9b91d9c4",
     "backup_path": "assets/backups/github-com-9b91d9c4.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:05.002822+00:00Z"
+    "last_checked": "2026-12-21T10:24:31.738543+00:00Z"
   },
   "https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&text=Why%20did%20the%20computer%20squeak%3F%20%E2%80%94%20Because%20someone%20stepped%20on%20its%20mouse!&fontSize=16&fontColor=ffffff&animation=twinkling": {
     "type": "image",
@@ -2323,10 +2323,10 @@
     "type": "image",
     "slug": "capsule-render-vercel-app-a1eb68b9",
     "path": "assets/auto/capsule-render-vercel-app-a1eb68b9.svg",
-    "sha256": "0984614b0a6e1e178f4fedfeab911c9b2710cf4fb5aa6a706ea307379f6e3a92",
+    "sha256": "1a1c1dceb38fe9e72eab78e2ee28834d2c8b9ea88ec1bc31847cd7e6454d82ff",
     "bytes": 2620,
     "last_status": "ok",
-    "last_checked": "2026-09-26T08:31:27.164564+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.098081+00:00Z"
   },
   "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=The%20best%20way%20to%20get%20a%20project%20done%20faster%20is%20to%20start%20sooner.&author=Jim%20Highsmith&t=1770353478": {
     "type": "image",
@@ -6034,7 +6034,7 @@
     "sha256": "870f9432d5526d821fc66ab87aa8942d7d752f366c3ecfdd42db0f4c553ae642",
     "bytes": 79501,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.407486+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.330311+00:00Z"
   },
   "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=The%20way%20to%20get%20started%20is%20to%20quit%20talking%20and%20begin%20doing.&author=Walt%20Disney&t=1797429925": {
     "type": "image",
@@ -6052,21 +6052,21 @@
     "sha256": "69f79f738727bdcc24c7d27cccc60237cb8908676f2b12aa93e4fba328f7869e",
     "bytes": 73733,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:14:59.774916+00:00Z"
+    "last_checked": "2026-12-21T10:24:24.495487+00:00Z"
   },
   "https://www.youtube.com/shorts/zvVSN2EbUOk": {
     "type": "link",
     "slug": "www-youtube-com-4e1de1c6",
     "backup_path": "assets/backups/www-youtube-com-4e1de1c6.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:08.534443+00:00Z"
+    "last_checked": "2026-12-21T10:24:31.187838+00:00Z"
   },
   "https://www.youtube.com/shorts/gAefgK5IvTM": {
     "type": "link",
     "slug": "www-youtube-com-7b326b18",
     "backup_path": "assets/backups/www-youtube-com-7b326b18.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:07.042831+00:00Z"
+    "last_checked": "2026-12-21T10:24:33.845938+00:00Z"
   },
   "https://www.youtube.com/shorts/m2RC75RkpQ4": {
     "type": "link",
@@ -6082,7 +6082,7 @@
     "sha256": "3f5bd27f33f307f5183915eb04ffd3dde80c07264c2a437447a5b0675a0792b2",
     "bytes": 103131,
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:04.289641+00:00Z"
+    "last_checked": "2026-12-21T10:24:20.189145+00:00Z"
   },
   "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Learning%20to%20write%20programs%20stretches%20your%20mind%2C%20and%20helps%20you%20think%20better%2C%20creates%20a%20way%20of%20thinking%20about%20things%20that%20I%20think%20is%20helpful%20in%20all%20domains.&author=Bill%20Gates&t=1797499708": {
     "type": "image",
@@ -6098,7 +6098,7 @@
     "slug": "www-youtube-com-bfb19432",
     "backup_path": "assets/backups/www-youtube-com-bfb19432.md",
     "last_status": "ok",
-    "last_checked": "2026-12-20T09:15:09.517574+00:00Z"
+    "last_checked": "2026-12-21T10:24:32.622648+00:00Z"
   },
   "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=The%20trouble%20with%20programmers%20is%20that%20you%20can%20never%20tell%20what%20a%20programmer%20is%20doing%20until%20it%27s%20too%20late.&author=Seymour%20Cray&t=1797569139": {
     "type": "image",
@@ -6126,5 +6126,14 @@
     "bytes": 2083,
     "last_status": "ok",
     "last_checked": "2026-12-20T09:14:56.303095+00:00Z"
+  },
+  "https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Programs%20must%20be%20written%20for%20people%20to%20read%2C%20and%20only%20incidentally%20for%20machines%20to%20execute.&author=Harold%20Abelson&t=1797842314": {
+    "type": "image",
+    "slug": "quotes-github-readme-vercel-app-75388671",
+    "path": "assets/auto/quotes-github-readme-vercel-app-75388671.svg",
+    "sha256": "f0b92b8f171bda05adb8b17b36c56569dbce1859bb602b0dc8e551b26ea98110",
+    "bytes": 2121,
+    "last_status": "ok",
+    "last_checked": "2026-12-21T10:24:26.650711+00:00Z"
   }
 }
