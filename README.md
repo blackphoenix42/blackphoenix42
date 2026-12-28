@@ -419,7 +419,7 @@ Text               39 mins         ⣄⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀
 
 <!-- QUOTE:START -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=Make%20it%20work%2C%20make%20it%20right%2C%20make%20it%20fast.&author=Kent%20Beck&t=1798406319" alt="Quote"/>
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark&quote=You%20give%20but%20little%20when%20you%20give%20of%20your%20possessions.%20It%20is%20when%20you%20give%20of%20yourself%20that%20you%20truly%20give.&author=Kahlil%20Gibran&t=1798421470" alt="Quote"/>
 </div>
 <!-- QUOTE:END -->
 
