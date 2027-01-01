@@ -1,7 +1,7 @@
 # Snapshot
 
-**Title**: (&#064;binary.phoenix) • Instagram photos and videos
+**Title**: Login • Instagram
 
 **Original**: <https://www.instagram.com/binary.phoenix/>
 
-_Last refreshed: 2026-12-31T02:03:17.825596+00:00Z_
+_Last refreshed: 2027-01-01T12:00:18.394932+00:00Z_
